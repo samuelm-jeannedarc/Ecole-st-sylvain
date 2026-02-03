@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informations pratiques - École Jeanne d'Arc : horaires, restauration, frais de scolarité, accueil en situation de handicap.">
+    <meta name="keywords" content="horaires, restauration, scolarité, handicap, informations pratiques">
+    <meta name="author" content="École Jeanne d'Arc">
+    <title>Infos Pratiques - École Jeanne d'Arc</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="ressources/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="ressources/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="ressources/favicon-180.png">
+    <link rel="shortcut icon" href="ressources/favicon.png">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img class="brand-logo" src="ressources/logo.png" alt="Logo École Jeanne d'Arc">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="info.html" class="nav-link active">Infos pratiques</a></li>
+                <li><a href="projects.html" class="nav-link">Projets</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="lang-toggle" id="langToggle" aria-label="Basculer la langue / Toggle language">
+                        <span class="lang-badge">FR / EN</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero fade-in">
+        <div class="container">
+            <h1 data-lang="fr">Informations Pratiques</h1>
+            <h1 data-lang="en" style="display: none;">Practical Information</h1>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <main class="container main-content">
+        <!-- Horaires -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Horaires d'Ouverture</h2>
+            <h2 data-lang="en" style="display: none;">Opening Hours</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3 data-lang="fr">Journée Scolaire</h3>
+                    <h3 data-lang="en" style="display: none;">School Day</h3>
+                    <ul>
+                        <li data-lang="fr"><strong>Matin :</strong> 8h30 - 12h00</li>
+                        <li data-lang="en" style="display: none;"><strong>Morning:</strong> 8:30 AM - 12:00 PM</li>
+                        <li data-lang="fr"><strong>Après-midi :</strong> 13h30 - 16h30</li>
+                        <li data-lang="en" style="display: none;"><strong>Afternoon:</strong> 1:30 PM - 4:30 PM</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Jours d'Accueil</h3>
+                    <h3 data-lang="en" style="display: none;">Open Days</h3>
+                    <p data-lang="fr">Lundi, mardi, jeudi et vendredi</p>
+                    <p data-lang="en" style="display: none;">Monday, Tuesday, Thursday, and Friday</p>
+                    <p data-lang="fr"><em>Mercredi : fermeture</em></p>
+                    <p data-lang="en" style="display: none;"><em>Wednesday: Closed</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Temps Périscolaire -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Temps Périscolaire</h2>
+            <h2 data-lang="en" style="display: none;">Before & After School Care</h2>
+
+            <p data-lang="fr">Nous proposons un service de garderie avant et après les heures scolaires pour accompagner les familles.</p>
+            <p data-lang="en" style="display: none;">We offer childcare services before and after school hours to support families.</p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3 data-lang="fr">Accueil du Matin</h3>
+                    <h3 data-lang="en" style="display: none;">Morning Care</h3>
+                    <p data-lang="fr">À partir de 7h30</p>
+                    <p data-lang="en" style="display: none;">From 7:30 AM</p>
+                    <p data-lang="fr">Supervision et petit-déjeuner disponible</p>
+                    <p data-lang="en" style="display: none;">Supervision and breakfast available</p>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Accueil du Soir</h3>
+                    <h3 data-lang="en" style="display: none;">Evening Care</h3>
+                    <p data-lang="fr">Jusqu'à 18h00</p>
+                    <p data-lang="en" style="display: none;">Until 6:00 PM</p>
+                    <p data-lang="fr">Goûter et activités ludiques</p>
+                    <p data-lang="en" style="display: none;">Snack and recreational activities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Restauration -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Restauration Scolaire</h2>
+            <h2 data-lang="en" style="display: none;">School Meals</h2>
+
+            <p data-lang="fr">La restauration scolaire est assurée par un prestataire de qualité, garantissant des repas équilibrés et variés.</p>
+            <p data-lang="en" style="display: none;">School meals are provided by a quality caterer, ensuring balanced and varied meals.</p>
+
+            <div class="info-card">
+                <h3 data-lang="fr">Organisation des Repas</h3>
+                <h3 data-lang="en" style="display: none;">Meal Organization</h3>
+                <ul>
+                    <li data-lang="fr">Menus variés et équilibrés</li>
+                    <li data-lang="en" style="display: none;">Varied and balanced menus</li>
+                    <li data-lang="fr">Prise en compte des régimes alimentaires particuliers</li>
+                    <li data-lang="en" style="display: none;">Consideration for special dietary needs</li>
+                    <li data-lang="fr">Surveillance et encadrement du midi par le personnel qualifié</li>
+                    <li data-lang="en" style="display: none;">Supervision and care during lunch by qualified staff</li>
+                    <li data-lang="fr">Apprentissage des bonnes manières et du vivre-ensemble</li>
+                    <li data-lang="en" style="display: none;">Learning good manners and living together</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Frais de Scolarité -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Frais de Scolarité</h2>
+            <h2 data-lang="en" style="display: none;">Tuition Fees</h2>
+
+            <p data-lang="fr">Les frais de scolarité sont établis de manière juste et transparente. Nous proposons plusieurs options de paiement pour faciliter l'accès à notre établissement.</p>
+            <p data-lang="en" style="display: none;">Tuition fees are set fairly and transparently. We offer several payment options to facilitate access to our school.</p>
+
+            <div class="info-card">
+                <h3 data-lang="fr">Informations Tarifaires</h3>
+                <h3 data-lang="en" style="display: none;">Pricing Information</h3>
+                <p data-lang="fr">Pour connaître les tarifs précis et les modalités de paiement, veuillez nous contacter directement. Une réunion peut être organisée pour discuter des possibilités de financement et d'aide éventuelles.</p>
+                <p data-lang="en" style="display: none;">To learn exact tuition and payment terms, please contact us directly. A meeting can be arranged to discuss possible financing and assistance options.</p>
+            </div>
+
+            <div class="info-card">
+                <h3 data-lang="fr">Aides et Allocations</h3>
+                <h3 data-lang="en" style="display: none;">Assistance & Allowances</h3>
+                <p data-lang="fr">Nous informons les familles des allocations familiales et aides possibles auprès des organismes compétents.</p>
+                <p data-lang="en" style="display: none;">We inform families about possible family allowances and assistance from relevant agencies.</p>
+            </div>
+        </section>
+
+        <!-- Handicap et Difficultés -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Accueil en Situation de Handicap</h2>
+            <h2 data-lang="en" style="display: none;">Welcoming Students with Disabilities</h2>
+
+            <p data-lang="fr">L'école s'engage à accueillir et à accompagner tous les élèves, y compris ceux en situation de handicap ou en difficulté scolaire.</p>
+            <p data-lang="en" style="display: none;">Our school is committed to welcoming and supporting all students, including those with disabilities or learning difficulties.</p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3 data-lang="fr">Accessibilité</h3>
+                    <h3 data-lang="en" style="display: none;">Accessibility</h3>
+                    <ul>
+                        <li data-lang="fr">Bâtiments adaptés et accessibles</li>
+                        <li data-lang="en" style="display: none;">Adapted and accessible buildings</li>
+                        <li data-lang="fr">Rampes d'accès et équipements adaptés</li>
+                        <li data-lang="en" style="display: none;">Ramps and adapted facilities</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Accompagnement Pédagogique</h3>
+                    <h3 data-lang="en" style="display: none;">Educational Support</h3>
+                    <ul>
+                        <li data-lang="fr">Aides spécialisées en classe</li>
+                        <li data-lang="en" style="display: none;">Specialized in-class support</li>
+                        <li data-lang="fr">Partenariat avec les services MDPH</li>
+                        <li data-lang="en" style="display: none;">Partnership with disability services</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organisation de la Semaine -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Organisation de la Semaine Scolaire</h2>
+            <h2 data-lang="en" style="display: none;">School Week Organization</h2>
+
+            <p data-lang="fr">Notre semaine scolaire est organisée de façon équilibrée et structurée pour favoriser l'apprentissage et le bien-être des enfants.</p>
+            <p data-lang="en" style="display: none;">Our school week is organized in a balanced and structured way to promote children's learning and well-being.</p>
+
+            <div class="info-card">
+                <h3 data-lang="fr">Emploi du Temps</h3>
+                <h3 data-lang="en" style="display: none;">Schedule</h3>
+                <ul>
+                    <li data-lang="fr"><strong>Français et Mathématiques :</strong> Prioritaires le matin</li>
+                    <li data-lang="en" style="display: none;"><strong>French & Mathematics:</strong> Priority in the morning</li>
+                    <li data-lang="fr"><strong>Éducation Physique :</strong> Séances régulières en salle de sport</li>
+                    <li data-lang="en" style="display: none;"><strong>Physical Education:</strong> Regular gym sessions</li>
+                    <li data-lang="fr"><strong>Arts Plastiques & Musique :</strong> Tous les jours</li>
+                    <li data-lang="en" style="display: none;"><strong>Arts & Music:</strong> Every day</li>
+                    <li data-lang="fr"><strong>Anglais :</strong> À partir du CP</li>
+                    <li data-lang="en" style="display: none;"><strong>English:</strong> From Grade 1 onwards</li>
+                    <li data-lang="fr"><strong>Récréations :</strong> Matin et après-midi pour détente et jeux</li>
+                    <li data-lang="en" style="display: none;"><strong>Breaks:</strong> Morning and afternoon for relaxation and play</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Vacances Scolaires -->
+        <section class="info-section fade-in-on-scroll">
+            <h2 data-lang="fr">Calendrier Scolaire</h2>
+            <h2 data-lang="en" style="display: none;">School Calendar</h2>
+
+            <p data-lang="fr">L'école suit le calendrier officiel du ministère de l'Éducation Nationale avec les vacances scolaires françaises.</p>
+            <p data-lang="en" style="display: none;">The school follows the official calendar of the French Ministry of Education.</p>
+
+            <div class="info-card">
+                <ul>
+                    <li data-lang="fr">Vacances d'été : juillet-août</li>
+                    <li data-lang="en" style="display: none;">Summer vacation: July-August</li>
+                    <li data-lang="fr">Vacances de Noël : 2 semaines</li>
+                    <li data-lang="en" style="display: none;">Christmas vacation: 2 weeks</li>
+                    <li data-lang="fr">Vacances de Février/Hiver : 2 semaines</li>
+                    <li data-lang="en" style="display: none;">Winter vacation: 2 weeks</li>
+                    <li data-lang="fr">Vacances de Printemps : 2 semaines</li>
+                    <li data-lang="en" style="display: none;">Spring vacation: 2 weeks</li>
+                    <li data-lang="fr">Jours fériés et ponts : selon le calendrier officiel</li>
+                    <li data-lang="en" style="display: none;">Public holidays: According to official calendar</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 data-lang="fr">École Jeanne d'Arc</h3>
+                <h3 data-lang="en" style="display: none;">École Jeanne d'Arc</h3>
+                <p data-lang="fr">Établissement d'enseignement privé</p>
+                <p data-lang="en" style="display: none;">Private educational institution</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-lang="fr">Navigation</h3>
+                <h3 data-lang="en" style="display: none;">Navigation</h3>
+                <ul>
+                    <li><a href="index.html" data-lang="fr">Accueil</a></li>
+                    <li><a href="info.html" data-lang="fr">Infos pratiques</a></li>
+                    <li><a href="projects.html" data-lang="fr">Projets</a></li>
+                    <li><a href="contact.html" data-lang="fr">Contact</a></li>
+                    
+                    <li><a href="index.html" data-lang="en" style="display: none;">Home</a></li>
+                    <li><a href="info.html" data-lang="en" style="display: none;">Practical Information</a></li>
+                    <li><a href="projects.html" data-lang="en" style="display: none;">Projects</a></li>
+                    <li><a href="contact.html" data-lang="en" style="display: none;">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 data-lang="fr">Adresse</h3>
+                <h3 data-lang="en" style="display: none;">Address</h3>
+                <p>Saint-Sylvain d'Anjou<br>Maine-et-Loire, France</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p data-lang="fr">&copy; 2024 École Jeanne d'Arc. Tous droits réservés.</p>
+            <p data-lang="en" style="display: none;">&copy; 2024 École Jeanne d'Arc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

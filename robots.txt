@@ -1,0 +1,13 @@
+# robots.txt - École Jeanne d'Arc
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://ecolejeannearc.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1

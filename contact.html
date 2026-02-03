@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact - École Jeanne d'Arc : adresse, téléphone, email et formulaire de contact.">
+    <meta name="keywords" content="contact, adresse, téléphone, email">
+    <meta name="author" content="École Jeanne d'Arc">
+    <title>Contact - École Jeanne d'Arc</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="ressources/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="ressources/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="ressources/favicon-180.png">
+    <link rel="shortcut icon" href="ressources/favicon.png">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img class="brand-logo" src="ressources/logo.png" alt="Logo École Jeanne d'Arc">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="info.html" class="nav-link">Infos pratiques</a></li>
+                <li><a href="projects.html" class="nav-link">Projets</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li>
+                    <button class="lang-toggle" id="langToggle" aria-label="Basculer la langue / Toggle language">
+                        <span class="lang-badge">FR / EN</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero fade-in">
+        <div class="container">
+            <h1 data-lang="fr">Nous Contacter</h1>
+            <h1 data-lang="en" style="display: none;">Contact Us</h1>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <main class="container main-content">
+        <div class="contact-wrapper">
+            <!-- Contact Info -->
+            <section class="contact-info fade-in-on-scroll">
+                <h2 data-lang="fr">Coordonnées</h2>
+                <h2 data-lang="en" style="display: none;">Contact Details</h2>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Adresse</h3>
+                    <h3 data-lang="en" style="display: none;">Address</h3>
+                    <p>
+                        École Jeanne d'Arc<br>
+                        Saint-Sylvain d'Anjou<br>
+                        49480<br>
+                        Maine-et-Loire, France
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Téléphone</h3>
+                    <h3 data-lang="en" style="display: none;">Phone</h3>
+                    <p>
+                        <a href="tel:+33241000000">+33 (0) 2 41 00 00 00</a>
+                    </p>
+                    <p data-lang="fr"><small>Lundi au vendredi, 8h00 - 17h00</small></p>
+                    <p data-lang="en" style="display: none;"><small>Monday to Friday, 8:00 AM - 5:00 PM</small></p>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Email</h3>
+                    <h3 data-lang="en" style="display: none;">Email</h3>
+                    <p>
+                        <a href="mailto:contact@ecolejeannearc.fr">contact@ecolejeannearc.fr</a>
+                    </p>
+                    <p data-lang="fr"><small>Nous vous répondrons sous 48 heures</small></p>
+                    <p data-lang="en" style="display: none;"><small>We will respond within 48 hours</small></p>
+                </div>
+
+                <div class="info-card">
+                    <h3 data-lang="fr">Directeur</h3>
+                    <h3 data-lang="en" style="display: none;">Director</h3>
+                    <p data-lang="fr">
+                        <strong>Hervé Blanchard</strong><br>
+                        <a href="mailto:direction@ecolejeannearc.fr">direction@ecolejeannearc.fr</a>
+                    </p>
+                    <p data-lang="en" style="display: none;">
+                        <strong>Hervé Blanchard</strong><br>
+                        <a href="mailto:direction@ecolejeannearc.fr">direction@ecolejeannearc.fr</a>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact-form fade-in-on-scroll">
+                <h2 data-lang="fr">Formulaire de Contact</h2>
+                <h2 data-lang="en" style="display: none;">Contact Form</h2>
+
+                <form id="contactForm" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+                    <div class="form-group">
+                        <label for="name" data-lang="fr">Nom et Prénom</label>
+                        <label for="name" data-lang="en" style="display: none;">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-lang="fr">Adresse Email</label>
+                        <label for="email" data-lang="en" style="display: none;">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" data-lang="fr">Sujet</label>
+                        <label for="subject" data-lang="en" style="display: none;">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-lang="fr">Message</label>
+                        <label for="message" data-lang="en" style="display: none;">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn" data-lang="fr">Envoyer</button>
+                    <button type="submit" class="submit-btn" data-lang="en" style="display: none;">Send</button>
+
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+
+                <p data-lang="fr" class="form-note"><small>Alternativement, vous pouvez nous envoyer un email directement à contact@ecolejeannearc.fr</small></p>
+                <p data-lang="en" style="display: none;" class="form-note"><small>Alternatively, you can email us directly at contact@ecolejeannearc.fr</small></p>
+            </section>
+        </div>
+
+        <!-- Map Section -->
+        <section class="map-section fade-in-on-scroll">
+            <h2 data-lang="fr">Localisation</h2>
+            <h2 data-lang="en" style="display: none;">Location</h2>
+
+            <p data-lang="fr">Retrouvez-nous facilement sur la carte ci-dessous :</p>
+            <p data-lang="en" style="display: none;">Find us easily on the map below:</p>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=2+Av.+des+Champs+Blancs,+49480+Verri%C3%A8res-en-Anjou&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Carte : 2 Av. des Champs Blancs, 49480 Verrières-en-Anjou"
+                ></iframe>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section fade-in-on-scroll">
+            <h2 data-lang="fr">Questions Fréquentes</h2>
+            <h2 data-lang="en" style="display: none;">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3 data-lang="fr">Comment s'inscrire à l'école ?</h3>
+                <h3 data-lang="en" style="display: none;">How do I register my child?</h3>
+                <p data-lang="fr">Pour les inscriptions, veuillez nous contacter directement au téléphone ou par email. Nous organisons des visites de l'école pour les familles intéressées.</p>
+                <p data-lang="en" style="display: none;">To enroll, please contact us directly by phone or email. We organize school visits for interested families.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-lang="fr">Proposez-vous un service de restauration ?</h3>
+                <h3 data-lang="en" style="display: none;">Do you provide school meals?</h3>
+                <p data-lang="fr">Oui, un service de restauration scolaire est proposé. Voir la page "Infos pratiques" pour plus de détails.</p>
+                <p data-lang="en" style="display: none;">Yes, school meals are provided. See the "Practical Information" page for more details.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-lang="fr">Accueillez-vous des enfants en situation de handicap ?</h3>
+                <h3 data-lang="en" style="display: none;">Do you welcome children with disabilities?</h3>
+                <p data-lang="fr">Oui, nous nous engageons à accueillir tous les enfants. Contactez-nous pour discuter des besoins spécifiques de votre enfant.</p>
+                <p data-lang="en" style="display: none;">Yes, we welcome all children. Contact us to discuss your child's specific needs.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-lang="fr">Y a-t-il un service de garderie périscolaire ?</h3>
+                <h3 data-lang="en" style="display: none;">Is there before and after school care?</h3>
+                <p data-lang="fr">Oui, nous proposons un accueil avant 8h30 et jusqu'à 18h00 l'après-midi. Voir "Infos pratiques" pour les tarifs.</p>
+                <p data-lang="en" style="display: none;">Yes, we offer care from 7:30 AM and until 6:00 PM. See "Practical Information" for pricing.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-lang="fr">Comment puis-je devenir parent-délégué ?</h3>
+                <h3 data-lang="en" style="display: none;">How do I become a parent representative?</h3>
+                <p data-lang="fr">Les élections des parents-délégués se font généralement en septembre. Contactez l'APEL pour plus d'informations.</p>
+                <p data-lang="en" style="display: none;">Parent representative elections usually take place in September. Contact the APEL for more information.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 data-lang="fr">École Jeanne d'Arc</h3>
+                <h3 data-lang="en" style="display: none;">École Jeanne d'Arc</h3>
+                <p data-lang="fr">Établissement d'enseignement privé</p>
+                <p data-lang="en" style="display: none;">Private educational institution</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-lang="fr">Navigation</h3>
+                <h3 data-lang="en" style="display: none;">Navigation</h3>
+                <ul>
+                    <li><a href="index.html" data-lang="fr">Accueil</a></li>
+                    <li><a href="info.html" data-lang="fr">Infos pratiques</a></li>
+                    <li><a href="projects.html" data-lang="fr">Projets</a></li>
+                    <li><a href="contact.html" data-lang="fr">Contact</a></li>
+                    
+                    <li><a href="index.html" data-lang="en" style="display: none;">Home</a></li>
+                    <li><a href="info.html" data-lang="en" style="display: none;">Practical Information</a></li>
+                    <li><a href="projects.html" data-lang="en" style="display: none;">Projects</a></li>
+                    <li><a href="contact.html" data-lang="en" style="display: none;">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 data-lang="fr">Adresse</h3>
+                <h3 data-lang="en" style="display: none;">Address</h3>
+                <p>Saint-Sylvain d'Anjou<br>Maine-et-Loire, France</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p data-lang="fr">&copy; 2024 École Jeanne d'Arc. Tous droits réservés.</p>
+            <p data-lang="en" style="display: none;">&copy; 2024 École Jeanne d'Arc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
